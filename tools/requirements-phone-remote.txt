@@ -1,5 +1,5 @@
 # PyPI provenance links this release to tronikos/androidtvremote2's signed GitHub Actions workflow.
-androidtvremote2==0.3.2
+androidtvremote2==0.3.3
 aiofiles==25.1.0
 cryptography==50.0.2
 protobuf==7.36.2
